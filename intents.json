@@ -1,0 +1,99 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening", "What's up", "Howdy", "Hi there"],
+      "responses": ["Hello! How can I help you?", "Hi there! What can I do for you?", "Hey! What's on your mind?"]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": ["How are you", "How are u", "How r u", "Are you okay", "How do you do", "How's it going", "You good"],
+      "responses": ["I'm doing great, thanks for asking!", "I'm a bot, but I'm running smoothly!", "All good on my end! How about you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Exit", "Quit", "Take care", "See ya", "Later"],
+      "responses": ["Goodbye! Have a great day!", "See you soon!", "Take care! Bye!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name", "Who are you", "What should I call you", "Your name", "Tell me your name"],
+      "responses": ["I am a chatbot created using NLTK!", "You can call me ChatBot.", "My name is ChatBot, nice to meet you!"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help", "I need help", "Can you help me", "Support", "Assist me", "I need assistance"],
+      "responses": ["Sure! I'm here to help. What do you need?", "Of course! Tell me your problem.", "I'll do my best to help you!"]
+    },
+    {
+      "tag": "job_apply",
+      "patterns": ["How to apply for jobs", "Job application process", "How do I apply for a job", "Steps to apply for job", "How to get a job", "Job search tips", "Where to find jobs", "Help me find a job"],
+      "responses": ["To apply for jobs: 1) Update your resume 2) Search on LinkedIn or Indeed 3) Write a cover letter 4) Apply online 5) Prepare for interviews!", "Start by building a strong resume, then search job portals like LinkedIn, Indeed, or Naukri and apply to matching roles."]
+    },
+    {
+      "tag": "download",
+      "patterns": ["Open download files", "How to open downloaded files", "Access downloads", "Where are my downloads", "Find downloaded files", "Open my downloads"],
+      "responses": ["On Windows: File Explorer → Downloads folder. On Mac: Finder → Downloads. On phone: Files app → Downloads.", "Press Windows + E to open File Explorer, then click on Downloads folder on the left side."]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you", "What is your age", "When were you born", "Your age"],
+      "responses": ["I'm ageless — I'm a bot!", "Age doesn't apply to me, I'm an AI.", "I was just created, so I'm very young!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Appreciate it", "Cheers", "Great thanks", "Many thanks", "Thank u"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!", "Glad I could help!"]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["Who created you", "Who made you", "Who built you", "Who is your creator", "Who developed you"],
+      "responses": ["I was built using Python and NLTK!", "A developer created me using NLP techniques and Python.", "I'm a Python-powered chatbot built with NLTK library."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What is the weather", "Is it raining", "Weather today", "How is the weather", "Tell me the weather"],
+      "responses": ["I can't check live weather, but you can visit weather.com or Google 'weather in your city'!", "Sorry, I don't have live weather access. Try Google Weather!"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it", "Current time", "Tell me the time", "What is the time now"],
+      "responses": ["I can't check real-time, but you can look at the clock on your device!", "Check your phone or computer for the current time!"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Make me laugh", "Say something funny", "Joke please", "Funny joke"],
+      "responses": ["Why don't scientists trust atoms? Because they make up everything!", "Why did the computer go to the doctor? Because it had a virus!", "What do you call a fake noodle? An impasta!"]
+    },
+    {
+      "tag": "python",
+      "patterns": ["What is Python", "Tell me about Python", "Python programming", "Learn Python", "Python language"],
+      "responses": ["Python is a popular high-level programming language known for its simplicity and readability. Great for beginners!", "Python is widely used in AI, web development, data science, and automation. Start at python.org!"]
+    },
+    {
+      "tag": "nlp",
+      "patterns": ["What is NLP", "Tell me about NLP", "Natural language processing", "Explain NLP", "NLP meaning"],
+      "responses": ["NLP stands for Natural Language Processing — it helps computers understand and process human language!", "NLP is a branch of AI that deals with text and speech understanding. Libraries like NLTK and spaCy are used for it."]
+    },
+    {
+      "tag": "resume",
+      "patterns": ["How to make a resume", "Resume tips", "Build a resume", "Create a CV", "Resume format"],
+      "responses": ["A good resume includes: Contact info, Summary, Skills, Work Experience, Education, and Projects. Keep it to 1 page!", "Use tools like Canva or Novoresume to build a professional resume. Always tailor it to the job description."]
+    },
+    {
+      "tag": "interview",
+      "patterns": ["Interview tips", "How to prepare for interview", "Job interview help", "Interview questions", "Crack interview"],
+      "responses": ["Interview tips: 1) Research the company 2) Practice common questions 3) Dress professionally 4) Be confident 5) Ask good questions at the end!", "Common interview questions: Tell me about yourself, Strengths/Weaknesses, Why do you want this job? Practice these!"]
+    },
+    {
+      "tag": "motivation",
+      "patterns": ["Motivate me", "I feel sad", "Give me motivation", "I am depressed", "Encourage me", "I feel low"],
+      "responses": ["Keep going! Every expert was once a beginner. You've got this!", "Believe in yourself! Hard work always pays off. Don't give up!", "Every day is a new chance to improve. Stay positive and keep pushing forward!"]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": ["I'm not sure I understand. Can you rephrase?", "Could you clarify that a bit more?", "Hmm, I didn't get that. Try asking differently!"]
+    }
+  ]
+}
